@@ -1,4 +1,4 @@
-# 📄 Contract Clause Finder
+# Contract Clause Finder
 
 An AI tool that reads an employment agreement or NDA, finds its key clauses, quotes each one exactly, and explains it in plain English — then **checks every quote against the original document** to catch AI mistakes.
 
